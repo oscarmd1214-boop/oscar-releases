@@ -10,3 +10,9 @@ Chaque application a sa propre *Release* (`messenger-v1.0.0`, …) avec :
 
 Les applications ne sont pas signées par Microsoft ni notariées par Apple : voir les instructions sur le portail
 https://oscar-sites.pages.dev
+
+## Liens
+
+- Portail de l'écosystème Oscar (présentation de chaque application) : https://oscar-sites.pages.dev
+- Moteur de recherche Oscar Search : https://oscar-search.oscarmd1214.workers.dev
+- Oscar Météo TV, la chaîne météo en direct : https://oscar-sites.pages.dev/meteo-tv
